@@ -49,6 +49,9 @@ The database password is not stored in config.json. Provide it through the `GOVW
 Run GoVWA 
 ```
 export GOVWA_DB_PASSWORD='<your database password>'
+export GOVWA_ADMIN_PASSWORD='<password for the admin user>'
+export GOVWA_USER1_PASSWORD='<password for user1>'
+export GOVWA_CSA_OTP='<verification code for the CSA lab>'
 go run app.go 
 ```
 ```
@@ -81,12 +84,7 @@ docker-compose down --remove-orphans --volumes
 
 ```
 
-GoVWA users:
-
-|uname|password|
-|-----|--------|
-|admin|govwaadmin|
-|user1|govwauser1|
+GoVWA users (`admin` and `user1`) are created during setup with the passwords from `GOVWA_ADMIN_PASSWORD` and `GOVWA_USER1_PASSWORD`.
 
 Explore the vulnerability.
 
